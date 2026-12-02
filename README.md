@@ -15,6 +15,7 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 ---
 
 ## Log per sessie
+<img width="1697" height="772" alt="Schermafbeelding 2026-12-02 183700" src="https://github.com/user-attachments/assets/4ad60eb7-90c8-4993-ba81-adac3c8e4db3" />
 
 _(nieuwste bovenaan; wat ik deed en waarom, niet hoe)_
 
