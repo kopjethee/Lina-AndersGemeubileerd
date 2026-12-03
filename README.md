@@ -13,9 +13,14 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 5. [Feedback en wat ik ermee deed](#feedback-en-wat-ik-ermee-deed)
 
 ---
+### Do 3 dec — Woonkamer voor mijn homepage
 
+Vandaag heb ik de woonkamer voor mijn homepage gemaakt. Ik wilde dat je bij binnenkomst het gevoel krijgt dat je thuiskomt in een unieke woonkamer, en dat elk meubelstuk later een knop wordt naar een pagina met die categorie meubels. Daarom heb ik met Gemini eerst een lege woonkamer laten genereren in de sfeer van mijn moodboard, in een breed formaat voor een landingspagina. Daarna heb ik op Pinterest losse afbeeldingen van meubels uit verschillende categorieën opgezocht (onder andere een bank, stoel, tapijt, tafel, kast en grammofoon) en Gemini gevraagd om die in dezelfde kamer te zetten, zonder iets extra toe te voegen. Het maakte niet uit of de kamer daardoor wat leeg oogt, want de meubels moeten los herkenbaar blijven om er knoppen op te kunnen zetten. 
+
+Prompt 1: "kan je zo'n woonkamer maken, maar dan leeg zonder meubels nog. in de vibe van het moodboard. maar dus helemaal leeg. en maak het in het formaat dat het de hele breedte pakt van een gemiddelde landingspage website"
+
+Prompt 2: "kan je met deze items een complete woonkamer maken zonder extra meubels of dingen toe te voegen? ik moet er namelijk straks buttons op coderen zodat men per item kan klikken en dan naar een pagina wordt gestuurd met die categorie spullen. het maakt niet uit of het leeg lijkt." Daarna: "in de woonkamer die je eerder gegenereerd hebt"
 ## Log per sessie
-<img width="1697" height="772" alt="Schermafbeelding 2026-12-02 183700" src="https://github.com/user-attachments/assets/4ad60eb7-90c8-4993-ba81-adac3c8e4db3" />
 
 _(nieuwste bovenaan; wat ik deed en waarom, niet hoe)_
 
@@ -51,6 +56,8 @@ Ik heb feedback op mijn schetsen gekregen en op hoe ik mijn idee verder moet uit
 
 **Opdracht 3 — Inspiratie verzamelen**
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c19c7ebd-4fea-4532-9274-f2d11fe294fb" />
+<img width="1697" height="772" alt="Schermafbeelding 2026-12-02 183700" src="https://github.com/user-attachments/assets/4ad60eb7-90c8-4993-ba81-adac3c8e4db3" />
+
 
 - **Wat deed ik:** Ik heb afbeeldingen en links verzameld voor mijn visuele onderzoek naar unieke meubels (zie de collage hierboven).
 - **Onderzoeksvragen die ik beantwoordde:** heden en verleden, associaties, symboliek/iconen, subcultuur, subonderwerpen. _(invullen wat ik vond)_
