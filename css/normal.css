@@ -47,8 +47,8 @@ footer {
 * MARK: Main
 **************************/
 
-.main {
-  max-width: 0;
+main {
+  max-width: none;
 }
 
 /**************************
