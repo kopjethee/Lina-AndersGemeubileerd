@@ -20,9 +20,11 @@ Vandaag heb ik de woonkamer voor mijn homepage gemaakt. Ik wilde dat je bij binn
 Prompt 1: "kan je zo'n woonkamer maken, maar dan leeg zonder meubels nog. in de vibe van het moodboard. maar dus helemaal leeg. en maak het in het formaat dat het de hele breedte pakt van een gemiddelde landingspage website"
 
 Prompt 2: "kan je met deze items een complete woonkamer maken zonder extra meubels of dingen toe te voegen? ik moet er namelijk straks buttons op coderen zodat men per item kan klikken en dan naar een pagina wordt gestuurd met die categorie spullen. het maakt niet uit of het leeg lijkt." Daarna: "in de woonkamer die je eerder gegenereerd hebt"
-## Log per sessie
+<img width="1584" height="672" alt="7a61c4ae-92dd-42b7-83bb-83c003f337bc" src="https://github.com/user-attachments/assets/f222d216-610f-4f11-bb41-02bf8404968c" />
+<img width="1584" height="672" alt="c52b41fa-d3dd-4a6a-8ef9-2658e59df7d8" src="https://github.com/user-attachments/assets/572045bb-d3bf-4e65-a842-7a21b9751883" />
 
-_(nieuwste bovenaan; wat ik deed en waarom, niet hoe)_
+De gegenereerde woonkamer (Gemini) is de afbeelding van mijn homepage, met de meubels die ik zelf heb uitgekozen erin geplaatst, zodat ik er knoppen op kan coderen.
+
 
 ### Vr 20 nov — Nieuwe repo opgezet
 
