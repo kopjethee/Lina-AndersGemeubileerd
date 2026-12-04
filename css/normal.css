@@ -2,7 +2,10 @@
   font-family: "Ms Madi";
   src: url("../fonts/MsMadi-Regular.woff2") format("woff2");
 }
-
+@font-face {
+  font-family: "Comic Relief";
+  src: url("../fonts/ComicRelief-Regular.woff2") format("woff2");
+}
 :root {
   color-scheme: light dark;
   --achtergrond: light-dark(#d9c6b0, #401d09);
