@@ -15,6 +15,11 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 ---
 ### Vr 4 dec — Homepage responsive maken
 
+- **Wr3 Validator**:
+ik heb mijn code eerder ook laten checken door ai met het schrijven, wanneer iets niet werkte en ik het probleem niet kon vinden. Dus problemen heb ik snel opgelost en heb ik geen fouten meer (los van de imgsrc eerder in de log en de button tekstkleur)
+<img width="546" height="1021" alt="image" src="https://github.com/user-attachments/assets/507ef3a4-522f-4776-8f7a-f872da7307a3" />
+
+
 Vandaag heb ik mijn homepage responsive gemaakt. De woonkamer van gisteren was te breed, dus op een telefoon wordt hij te klein om iets op te klikken plus het ziet er niet uit. Daarom heb ik ook een staande versie van de kamer gemaakt die ik op de telefoon laat zien. Met `<picture>` kiest de browser gelukkig zelf de goede foto. Voor light en dark mode heb ik ook donkere versies van beide foto's (`prefers-color-scheme: dark`), dus het zijn er in totaal vier. De foto's heb ik in Squoosh verkleind zodat de pagina niet te zwaar wordt en te lang duurt met laden.
 
 Daarna de knoppen. Elke meubel is een gewone link in een `<nav>`. Omdat de twee foto's een andere indeling hebben, heb ik twee sets percentages: 1 voor de telefoon en 1 binnen @media. De knoppen zijn halfdoorzichtig bruin met een gouden randje, zodat je de foto er nog doorheen ziet.
