@@ -13,10 +13,25 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 5. [Feedback en wat ik ermee deed](#feedback-en-wat-ik-ermee-deed)
 
 ---
+### Vr 4 dec — Homepage responsive maken
+
+Vandaag heb ik mijn homepage responsive gemaakt. De woonkamer van gisteren is breed, dus op een telefoon zou hij te klein worden om iets op te klikken. Daarom heb ik ook een staande versie van de kamer gemaakt die ik op de telefoon laat zien. Met het `<picture>`-element kiest de browser zelf de goede foto: breder dan 40em krijgt de brede foto, daaronder de staande. Voor light en dark mode heb ik ook donkere versies van beide foto's (`prefers-color-scheme: dark`), dus het zijn er in totaal vier. De foto's heb ik in Squoosh verkleind zodat de pagina niet te zwaar wordt en te lang duurt met laden.
+
+Daarna de knoppen. Elk meubelstuk is een gewone link in een `<nav>` binnen de `<figure>`. De figure heeft `position: relative` en de links `position: absolute` met `left` en `top` in procenten, zodat ze meeschalen met de foto. Omdat de twee foto's een andere indeling hebben, heb ik twee sets percentages: 1 voor de telefoon en 1 binnen @media. De knoppen zijn halfdoorzichtig bruin met een gouden randje, zodat je de foto er nog doorheen ziet. Het zijn zes knoppen: belichting, stoelen, tafels, sofa's, decor en songtekst.
+
+De titel staat nu midden op het plafond, in twee regels waarvan de tweede schuin naar rechts staat, zoals in mijn schets. Het eerste formaat was te groot en liep over de kast, dus ik heb de lettergrootte met `clamp()` kleiner gemaakt. Ik heb ook het contrast van de titel op het plafond gemeten voor alle vier de foto's, want het plafond is in light en dark mode een andere kleur. De titel is donkerbruin op de lichte foto's en beige op de donkere.
+
+
+
+Wat ik tegenkwam: mijn donkere foto's laadden eerst niet. Er stond `imgsrcset` in plaats van `srcset`, en een bestandsnaam zonder het cijfer 1 dat in de echte bestandsnaam zat. Ik ontdekte het door in de developer tools bij Network te kijken welke foto geladen werd. Ook bleek dat mijn knoptekst in light mode onleesbaar was, omdat ik de tekstkleur had laten wisselen terwijl de knop altijd bruin is. Daarom heb ik een aparte kleur voor de knoptekst gemaakt.
+<img width="1192" height="810" alt="image" src="https://github.com/user-attachments/assets/63176b5f-afe5-4d7f-8358-f286fa412799" />
+
+
+
 ### Do 3 dec — Woonkamer voor mijn homepage
 
 Vandaag heb ik de woonkamer voor mijn homepage gemaakt. Ik wilde dat je bij binnenkomst het gevoel krijgt dat je thuiskomt in een unieke woonkamer, en dat elk meubelstuk later een knop wordt naar een pagina met die categorie meubels. Daarom heb ik met Gemini eerst een lege woonkamer laten genereren in de sfeer van mijn moodboard, in een breed formaat voor een landingspagina. Daarna heb ik op Pinterest losse afbeeldingen van meubels uit verschillende categorieën opgezocht (onder andere een bank, stoel, tapijt, tafel, kast en grammofoon) en Gemini gevraagd om die in dezelfde kamer te zetten, zonder iets extra toe te voegen. Het maakte niet uit of de kamer daardoor wat leeg oogt, want de meubels moeten los herkenbaar blijven om er knoppen op te kunnen zetten. 
-
+<img width="2048" height="1384" alt="image" src="https://github.com/user-attachments/assets/cfa2ef72-8d38-4601-89ff-a0d2eafd98e5" />
 Prompt 1: "kan je zo'n woonkamer maken, maar dan leeg zonder meubels nog. in de vibe van het moodboard. maar dus helemaal leeg. en maak het in het formaat dat het de hele breedte pakt van een gemiddelde landingspage website"
 
 Prompt 2: "kan je met deze items een complete woonkamer maken zonder extra meubels of dingen toe te voegen? ik moet er namelijk straks buttons op coderen zodat men per item kan klikken en dan naar een pagina wordt gestuurd met die categorie spullen. het maakt niet uit of het leeg lijkt." Daarna: "in de woonkamer die je eerder gegenereerd hebt"
