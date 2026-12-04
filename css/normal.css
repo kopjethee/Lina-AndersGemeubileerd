@@ -138,6 +138,14 @@ figure nav a:nth-of-type(6) {
     top: 49%;
   } /* songtekst */
 }
+figure h1 {
+  position: absolute;
+  top: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  color: var(--titel);
+}
 /**************************
 * MARK: Section ...
 **************************/
