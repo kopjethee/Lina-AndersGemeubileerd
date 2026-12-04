@@ -82,7 +82,7 @@ figure nav a {
   padding: 0.5em 0.75em;
   border-radius: 2em;
   background-color: rgb(64 29 9 / 0.65);
-  color: var(--tekst);
+  color: var(--knoptekst);
   text-decoration: none;
   display: grid;
   place-items: center;
