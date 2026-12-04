@@ -35,7 +35,21 @@ body {
 header {
   max-width: inherit;
 }
+h1 {
+  font-family: "Ms Madi", cursive;
+  font-weight: normal;
+  font-size: clamp(3rem, 12vw, 7rem);
+  line-height: 0.9;
+  margin: 0;
+}
 
+h1 span {
+  display: block;
+}
+
+h1 span:last-child {
+  margin-left: 1.5em;
+}
 /**************************
 * MARK: Footer
 **************************/
