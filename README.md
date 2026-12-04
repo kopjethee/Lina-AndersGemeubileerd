@@ -13,7 +13,7 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 5. [Feedback en wat ik ermee deed](#feedback-en-wat-ik-ermee-deed)
 
 ---
-### Vr 4 dec — Homepage responsive maken
+### Vr 4 dec 
 
 - **Wr3 Validator**:
 ik heb mijn code eerder ook laten checken door ai met het schrijven, wanneer iets niet werkte en ik het probleem niet kon vinden. Dus problemen heb ik snel opgelost en heb ik geen fouten meer (los van de imgsrc eerder in de log en de button tekstkleur)
@@ -58,7 +58,7 @@ Prompt 2: "kan je met deze items een complete woonkamer maken zonder extra meube
 De gegenereerde woonkamer (Gemini) is de afbeelding van mijn homepage, met de meubels die ik zelf heb uitgekozen erin geplaatst, zodat ik er knoppen op kan coderen.
 
 
-### Vr 20 nov — Nieuwe repo opgezet
+### Vr 20 nov 
 
 **Wat deed ik:** Een nieuwe GitHub-repo gemaakt met het sjabloon van school als basis, zodat mijn herkansing een schone geschiedenis heeft.
 **Waarom:** Ik wil een schone start met een duidelijke tijdlijn, zodat mijn proces in de herkansing zichtbaar is.
@@ -68,7 +68,7 @@ Ik heb feedback op mijn schetsen gekregen en op hoe ik mijn idee verder moet uit
 
 ---
 
-### Ma 16 nov — Verkenning onderwerp
+### Ma 16 nov 
 
 **De opdracht (sprint 1):** Maak een digital garden waarin mensen kunnen ervaren hoe ik mijn onderwerp beleef, voel, zie en hoor. Eerst een visueel en inhoudelijk onderzoek, daarna schetsen vertalen naar HTML en CSS, en tot slot kritisch bekijken en verbeteren. Deze week: bestaande digital gardens analyseren, een eigen verkenning schrijven en 50 afbeeldingen verzamelen.
 
