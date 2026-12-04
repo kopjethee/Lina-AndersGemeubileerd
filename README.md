@@ -121,24 +121,29 @@ mijn niche is unieke meubels en decorstukken geworden, omdat ik gek ben op uniek
 
 - **Sfeerwoord:** warm
 - **Concept:** Een woonkamer als landingspagina, zodat je ervaart dat je thuiskomt in een unieke woonkamer en vanuit daar naar andere pagina's navigeert.
-- **Kleur (en waarom):** _(hex-codes + reden)_
-- **Typografie (en waarom):** _(lettertypes + reden)_
-- **Vorm/beeld:** _(bijvoorbeeld foto's van meubels, en waarom)_
-- **Meerdere richtingen:** Op 20 november maakte ik schetsen (zie mijn log). Mijn keuze: _(welke schets, en waarom)_
-- **Ontwerpprincipes:** _(bijvoorbeeld visuele hiërarchie en gestalt, en waar je ze ziet)_
+- **Kleur (en waarom):** Warme kleuren die je een warm gevoel geven en ook passen bij het thema.
+- **Typografie (en waarom):** Ms madi voor de sierleytters en comic relief voor de rest
+- **Vorm/beeld:** zie schetsen
+- **Meerdere richtingen:** Op 20 november maakte ik schetsen
+- **Ontwerpprincipes:** nog niet
 
 ---
 
 ## Bronnen en AI-gebruik
 
 
-**Afbeeldingen:** Pinterest (zoekterm "unique furniture"), _(datum)_. Gegenereerde afbeeldingen noteer ik apart, met tool, prompt en datum.
+**Afbeeldingen:** Pinterest (zoekterm "unique furniture"). Gegenereerde afbeeldingen door Gemini.
 
 **Lettertypes:** _(naam + link, bijvoorbeeld Google Fonts)_
 
-**Tools:** _(bijvoorbeeld W3C-validator, Squoosh, Lighthouse: alleen wat ik echt gebruikt heb)_
+**Tools:** W3C-validator, Squoosh, Wepdev, chrome devtools, Pinterest
 
 **Lesstof:** Lesstof _Het web is voor iedereen_, HvA (DLO).
+ Lesstof "Responsive afbeeldingen" en "Naar een responsive design", _Het web is voor iedereen_, HvA (DLO)
+- Michael Burrows, "Add CSS animated hotspot links to a responsive image", https://dev.to/michaelburrows/add-css-animated-hotspot-links-to-a-responsive-image-275i
+- Jim Frenette, "CSS responsive hotspots", https://dev.to/jimfrenette/css-responsive-hotspots-1j25
+- MDN, "Layout and the containing block", https://developer.mozilla.org/docs/Web/CSS/Containing_block
+
 
 **AI-gebruik:** Ik heb een AI-assistent gebruikt als gids voor uitleg en controle. Mijn ontwerp, content en code heb ik zelf gemaakt.
 
