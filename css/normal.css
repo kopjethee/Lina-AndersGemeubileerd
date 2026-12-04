@@ -108,8 +108,8 @@ figure nav a:nth-of-type(5) {
   top: 60%;
 } /* decor*/
 figure nav a:nth-of-type(6) {
-  left: 23%;
-  top: 73%;
+  left: 17%;
+  top: 95%;
 } /* songtekst */
 
 @media (width > 40em) {
