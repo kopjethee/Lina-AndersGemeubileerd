@@ -57,6 +57,7 @@ figure {
 }
 
 figure nav a {
+  border: 2px solid var(--goud);
   position: absolute;
   transform: translate(-50%, -50%);
   min-width: 2.75em;
