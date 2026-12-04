@@ -63,7 +63,7 @@ figure nav a {
   min-height: 2.75em;
   padding: 0.5em 0.75em;
   border-radius: 2em;
-  background-color: transparent;
+  background-color: rgb(64 29 9 / 0.65);
   color: var(--tekst);
   text-decoration: none;
   display: grid;
