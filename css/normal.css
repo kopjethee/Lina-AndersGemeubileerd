@@ -50,6 +50,25 @@ footer {
 main {
   max-width: none;
 }
+
+figure {
+  margin: 0;
+  position: relative;
+}
+
+figure nav a {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-width: 2.75em;
+  min-height: 2.75em;
+  padding: 0.5em 0.75em;
+  border-radius: 2em;
+  background-color: var(--achtergrond);
+  color: var(--tekst);
+  text-decoration: none;
+  display: grid;
+  place-items: center;
+}
 figure nav a:nth-of-type(1) {
   left: 69%;
   top: 34%;
