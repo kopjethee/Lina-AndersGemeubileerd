@@ -34,11 +34,16 @@
     <main>
       <figure class="hero">
         <picture>
-          <source srcset="images/woonkamer3.jpg" media="(width > 40em)" />
-          <img
-            src="images/woonkamer-staand.jpg"
-            alt="woonkamer met een boekenkast, sofa, stoel, tafel, decor en grammofoon"
+          <source
+            imgsrcset="images/donkerwoonkamer.jpg"
+            media="(width > 40em) and (prefers-color-scheme: dark)"
           />
+          <source srcset="images/woonkamer3.jpg" media="(width > 40em)" />
+          <source
+            srcset="images/donkerwoonkamerstaand.jpg"
+            media="(prefers-color-scheme: dark)"
+          />
+          <img src="images/woonkamer-staand.jpg" alt="..." />
         </picture>
         <nav>
           <a href="belichting.html">belichting</a>
