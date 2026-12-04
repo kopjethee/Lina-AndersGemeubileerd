@@ -34,6 +34,11 @@ Wat ik tegenkwam: mijn donkere foto's laadden eerst niet. Er stond `imgsrcset` i
 - **Meerdere richtingen:** Op 20 november maakte ik schetsen; een woonkamer met knoppen op de meubels, en een versie voor de telefoon. Mijn keuze: de woonkamer-homepage met ronde knoppen op de meubels, omdat je dan echt het gevoel hebt dat je thuiskomt en het meest laat zien wat mijn onderwerp is. Ik ben tussentijds van art deco naar art nouveau gegaan, omdat die stijl meer bij mijn smaak past.
 - **Ontwerpprincipes:** Visuele hiërarchie: de titel staat bovenaan en is het grootste, daarna de foto, daarna de knoppen. Gestalt: de knoppen hebben dezelfde vorm, kleur en rand, dus je ziet ze als 1 groep.
 Fluïde layout: foto en titel schalen mee met de schermbreedte (`clamp()`, procenten).
+Lesstof "Responsive afbeeldingen" en "Naar een responsive design", _Het web is voor iedereen_, HvA (DLO)
+- Michael Burrows, "Add CSS animated hotspot links to a responsive image", https://dev.to/michaelburrows/add-css-animated-hotspot-links-to-a-responsive-image-275i
+- Jim Frenette, "CSS responsive hotspots", https://dev.to/jimfrenette/css-responsive-hotspots-1j25
+- MDN, "Layout and the containing block", https://developer.mozilla.org/docs/Web/CSS/Containing_block
+  
 
 ### Do 3 dec — Woonkamer voor mijn homepage
 
