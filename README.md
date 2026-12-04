@@ -131,7 +131,6 @@ mijn niche is unieke meubels en decorstukken geworden, omdat ik gek ben op uniek
 
 ## Bronnen en AI-gebruik
 
-Bronnen staan ook als comment in mijn code.
 
 **Afbeeldingen:** Pinterest (zoekterm "unique furniture"), _(datum)_. Gegenereerde afbeeldingen noteer ik apart, met tool, prompt en datum.
 
@@ -141,13 +140,7 @@ Bronnen staan ook als comment in mijn code.
 
 **Lesstof:** Lesstof _Het web is voor iedereen_, HvA (DLO).
 
-**AI-gebruik:** Ik heb een AI-assistent gebruikt als gids voor uitleg en controle. Mijn ontwerp, content en code heb ik zelf gemaakt en kan ik uitleggen.
+**AI-gebruik:** Ik heb een AI-assistent gebruikt als gids voor uitleg en controle. Mijn ontwerp, content en code heb ik zelf gemaakt.
 
 ---
 
-## Feedback en wat ik ermee deed
-
-| Datum  | Van wie      | Wat werd gezegd                                 | Wat doe ik ermee |
-| ------ | ------------ | ----------------------------------------------- | ---------------- |
-| 13 nov | _(invullen)_ | _(invullen)_                                    | _(invullen)_     |
-| 20 nov | _(invullen)_ | Tips over mijn schetsen en over light/dark mode | _(invullen)_     |
