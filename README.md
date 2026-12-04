@@ -15,18 +15,25 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 ---
 ### Vr 4 dec — Homepage responsive maken
 
-Vandaag heb ik mijn homepage responsive gemaakt. De woonkamer van gisteren is breed, dus op een telefoon zou hij te klein worden om iets op te klikken. Daarom heb ik ook een staande versie van de kamer gemaakt die ik op de telefoon laat zien. Met het `<picture>`-element kiest de browser zelf de goede foto: breder dan 40em krijgt de brede foto, daaronder de staande. Voor light en dark mode heb ik ook donkere versies van beide foto's (`prefers-color-scheme: dark`), dus het zijn er in totaal vier. De foto's heb ik in Squoosh verkleind zodat de pagina niet te zwaar wordt en te lang duurt met laden.
+Vandaag heb ik mijn homepage responsive gemaakt. De woonkamer van gisteren was te breed, dus op een telefoon wordt hij te klein om iets op te klikken plus het ziet er niet uit. Daarom heb ik ook een staande versie van de kamer gemaakt die ik op de telefoon laat zien. Met `<picture>` kiest de browser gelukkig zelf de goede foto. Voor light en dark mode heb ik ook donkere versies van beide foto's (`prefers-color-scheme: dark`), dus het zijn er in totaal vier. De foto's heb ik in Squoosh verkleind zodat de pagina niet te zwaar wordt en te lang duurt met laden.
 
-Daarna de knoppen. Elk meubelstuk is een gewone link in een `<nav>` binnen de `<figure>`. De figure heeft `position: relative` en de links `position: absolute` met `left` en `top` in procenten, zodat ze meeschalen met de foto. Omdat de twee foto's een andere indeling hebben, heb ik twee sets percentages: 1 voor de telefoon en 1 binnen @media. De knoppen zijn halfdoorzichtig bruin met een gouden randje, zodat je de foto er nog doorheen ziet. Het zijn zes knoppen: belichting, stoelen, tafels, sofa's, decor en songtekst.
+Daarna de knoppen. Elke meubel is een gewone link in een `<nav>`. Omdat de twee foto's een andere indeling hebben, heb ik twee sets percentages: 1 voor de telefoon en 1 binnen @media. De knoppen zijn halfdoorzichtig bruin met een gouden randje, zodat je de foto er nog doorheen ziet.
 
-De titel staat nu midden op het plafond, in twee regels waarvan de tweede schuin naar rechts staat, zoals in mijn schets. Het eerste formaat was te groot en liep over de kast, dus ik heb de lettergrootte met `clamp()` kleiner gemaakt. Ik heb ook het contrast van de titel op het plafond gemeten voor alle vier de foto's, want het plafond is in light en dark mode een andere kleur. De titel is donkerbruin op de lichte foto's en beige op de donkere.
+De titel staat nu midden op het plafond, in twee regels waarvan de tweede schuin naar rechts staat, zoals in mijn schets. Het eerste formaat was te groot en liep over de kast waardoor het onduidelijk werd, dus ik heb de lettergrootte met `clamp()` kleiner gemaakt. Ik heb ook het contrast van de titel op het plafond gemeten voor alle vier de foto's, want het plafond is in light en dark mode een andere kleur. De titel is donkerbruin op de lichte foto's en beige op de donkere. ik heb https://web.dev/learn/html gebruikt (wepdev)
 
 
 
-Wat ik tegenkwam: mijn donkere foto's laadden eerst niet. Er stond `imgsrcset` in plaats van `srcset`, en een bestandsnaam zonder het cijfer 1 dat in de echte bestandsnaam zat. Ik ontdekte het door in de developer tools bij Network te kijken welke foto geladen werd. Ook bleek dat mijn knoptekst in light mode onleesbaar was, omdat ik de tekstkleur had laten wisselen terwijl de knop altijd bruin is. Daarom heb ik een aparte kleur voor de knoptekst gemaakt.
+Wat ik tegenkwam: mijn donkere foto's laadden eerst niet. Er stond `imgsrcset` in plaats van `srcset`, en een bestandsnaam zonder het cijfer 1 dat in de echte bestandsnaam zat. Ik ontdekte het door w3c validator te gebruiken. Ookbleek dat mijn knoptekst in light mode onleesbaar was, omdat ik de tekstkleur had laten wisselen terwijl de knop aaltijd bruin is. Daarom heb ik een aparte kleur voor de knoptekst gemaakt.
 <img width="1192" height="810" alt="image" src="https://github.com/user-attachments/assets/63176b5f-afe5-4d7f-8358-f286fa412799" />
 
-
+- **Kleur (en waarom):** Warm bruin en beige, gebaseerd op de woonkamer en mijn moodboard.
+ Het contrast tussen tekst en achtergrond is 9,05 dus ruim boven de 4,5 die volgess WCAG moet. Alle kleuren staan als custom properties nu in root.
+- **Typografie (en waarom):** Voor de titel gebruik ik Ms Madi omdat het een sierlijk handschrift is dat past bij art nouveau en bij mijn schets.
+  
+- **Vorm/beeld:** Een woonkamer als homepage, met organische vormen uit art nouveau die ook terugkomen in de ronde knoppen. De afbeeldingen zijn gegenereerd met Gemini, met meubels van Pinterest erin geplaatst (zie Bronnen).
+- **Meerdere richtingen:** Op 20 november maakte ik schetsen; een woonkamer met knoppen op de meubels, en een versie voor de telefoon. Mijn keuze: de woonkamer-homepage met ronde knoppen op de meubels, omdat je dan echt het gevoel hebt dat je thuiskomt en het meest laat zien wat mijn onderwerp is. Ik ben tussentijds van art deco naar art nouveau gegaan, omdat die stijl meer bij mijn smaak past.
+- **Ontwerpprincipes:** Visuele hiërarchie: de titel staat bovenaan en is het grootste, daarna de foto, daarna de knoppen. Gestalt: de knoppen hebben dezelfde vorm, kleur en rand, dus je ziet ze als 1 groep.
+Fluïde layout: foto en titel schalen mee met de schermbreedte (`clamp()`, procenten).
 
 ### Do 3 dec — Woonkamer voor mijn homepage
 
