@@ -140,7 +140,7 @@ figure nav a:nth-of-type(6) {
 }
 figure h1 {
   position: absolute;
-  top: 3%;
+  top: 5%;
   left: 50%;
   transform: translateX(-50%);
   width: max-content;
