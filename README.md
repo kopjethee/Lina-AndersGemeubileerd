@@ -14,7 +14,15 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 
 ---
 ### Vr 4 dec 
+**Feedback**
 
+Ik heb met Justus, Charlie en Nicky gepraat en de volgende feedback van hen ontvangen:
+- De titel moet meer naar voren komen. Hij was eerst groter, maar niet duidelijk genoeg. Een rand of diepte kan dat misschien oplossen.
+- Ik moet de practica over CSS gradients toepassen op de bruine achtergrond van mijn site.
+- De knoppen op de webversie moeten een hoverstate krijgen.
+- Ik moet consistenter zijn met hoofdletters, vooral bij de knoppen.
+- 
+Ik begin met de titel, de hoofdletters en de hover, want die kan ik meteen aanpassen. Daarna doe ik de practica en pas ik een gradient toe op de achtergrond. Over de uncanny afbeeldingen heb ik ervoor gekozen om de afbeeldingen te laten  zoals ze zijn en maak liever de hele site uncanny.
 - **Wr3 Validator**:
 ik heb mijn code eerder ook laten checken door ai met het schrijven, wanneer iets niet werkte en ik het probleem niet kon vinden. Dus problemen heb ik snel opgelost en heb ik geen fouten meer (los van de imgsrc eerder in de log en de button tekstkleur)
 <img width="546" height="1021" alt="image" src="https://github.com/user-attachments/assets/507ef3a4-522f-4776-8f7a-f872da7307a3" />
