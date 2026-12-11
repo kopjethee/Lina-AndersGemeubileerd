@@ -64,6 +64,10 @@ Prompt 2: "kan je met deze items een complete woonkamer maken zonder extra meube
 <img width="1584" height="672" alt="c52b41fa-d3dd-4a6a-8ef9-2658e59df7d8" src="https://github.com/user-attachments/assets/572045bb-d3bf-4e65-a842-7a21b9751883" />
 
 De gegenereerde woonkamer (Gemini) is de afbeelding van mijn homepage, met de meubels die ik zelf heb uitgekozen erin geplaatst, zodat ik er knoppen op kan coderen.
+### Ma 23 nov
+**Bi-weekly geek 1**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/82a4adf1-1b6a-4b0f-bc3e-b15a89da4ec8" />
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/1b17c1c1-b3dc-42d6-b136-ff1c9ff30c37" />
 
 
 ### Vr 20 nov 
