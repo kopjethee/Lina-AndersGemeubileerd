@@ -145,6 +145,26 @@ figure nav a {
   display: grid;
   place-items: center;
 }
+figure nav a:focus-visible {
+  background-color: var(--goud);
+  color: var(--donkerbruin);
+  transform: translate(-50%, -50%) scale(1.15);
+  box-shadow: 0 0 0 4px var(--donkerbruin);
+  outline: 4px solid var(--focus);
+  outline-offset: 4px;
+}
+
+figure nav a:active {
+  transform: translate(-50%, -50%) scale(0.95);
+}
+
+@media (hover: hover) {
+  figure nav a:hover {
+    background-color: var(--goud);
+    color: var(--donkerbruin);
+  }
+}
+
 figure nav li:nth-of-type(1) a {
   left: 69%;
   top: 34%;
