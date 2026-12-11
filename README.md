@@ -13,6 +13,11 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 5. [Feedback en wat ik ermee deed](#feedback-en-wat-ik-ermee-deed)
 
 ---
+### Ma 7 dec
+**Bi weekly geek 2**
+<img width="1600" height="1052" alt="image" src="https://github.com/user-attachments/assets/4419f753-16b5-416c-a952-3eae3534ec77" />
+<img width="1600" height="1040" alt="image" src="https://github.com/user-attachments/assets/edb113da-675f-496d-9bb8-55b2387ac8b3" />
+
 ### Vr 4 dec 
 **Feedback**
 
