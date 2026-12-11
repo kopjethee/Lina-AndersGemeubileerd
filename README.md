@@ -20,6 +20,13 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 **Feedback**
 Vasilis heeft me verteld dat ik de buttons anders moet vormgeven, want als je door de website tabt krijg je niet duidelijk te zien welke button geselecteerd is door de bestaande rand om alle knoppen heen.
 
+Vandaag ben ik bezig geweest met mijn titel groter en pakkender maken. Ik heb hem in eerste instantie groter gemaakt, maar in donker modus vind ik hem toch iets te veel wegvallen aan de rechterkant. Dus ik heb het duidelijker gemaakt met schaduw en een randje.
+
+**before**
+<img width="1297" height="467" alt="image" src="https://github.com/user-attachments/assets/418bf153-e9b5-4676-8798-826ea7f48413" />
+
+**After**
+
 ### Vr 4 dec 
 **Feedback**
 
