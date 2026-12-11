@@ -98,6 +98,24 @@ figure {
   margin: 0;
   position: relative;
 }
+figure::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(
+      circle at 30% 20%,
+      rgb(255 230 180 / 0.18),
+      transparent 40%
+    ),
+    radial-gradient(ellipse at 50% 45%, transparent 45%, var(--vignet) 100%);
+  pointer-events: none;
+}
+
+figure nav a,
+figure h1 {
+  z-index: 1;
+}
 figure picture {
   display: block;
 }
