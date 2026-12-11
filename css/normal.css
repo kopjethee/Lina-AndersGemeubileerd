@@ -81,6 +81,20 @@ figure nav ul {
   margin: 0;
   padding: 0;
 }
+figure nav a {
+  border: 2px solid var(--goud);
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-width: 2.75em;
+  min-height: 2.75em;
+  padding: 0.5em 0.75em;
+  border-radius: 2em;
+  background-color: rgb(64 29 9 / 0.8);
+  color: var(--knoptekst);
+  text-decoration: none;
+  display: grid;
+  place-items: center;
+}
 figure nav li:nth-of-type(1) a {
   left: 69%;
   top: 34%;
