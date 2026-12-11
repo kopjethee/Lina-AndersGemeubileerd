@@ -16,6 +16,7 @@
   --titel: light-dark(#401d09, #f0dcc0);
   --titel-rand: light-dark(var(--goud), var(--rand));
   --knoptekst: #d9c6b0;
+  --donkerbruin: #401d09;
 }
 
 *,
