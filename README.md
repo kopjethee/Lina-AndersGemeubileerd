@@ -13,6 +13,44 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 5. [Feedback en wat ik ermee deed](#feedback-en-wat-ik-ermee-deed)
 
 ---
+### Do 10 dec — Feedback verwerken, toegankelijkheid testen en categoriepagina's
+
+Vandaag heb ik de feedback van 4 en 7 dec verwerkt en mijn site getest op toegankelijkheid. Het begon met de homepage: de foto vult nu het hele scherm, zonder header en zonder scrollen, zodat het echt voelt alsof je in de woonkamer staat. Op de categoriepagina's wordt "Anders Gemeubileerd" een kleine knop bovenaan om terug te gaan naar de woonkamer. Die pagina's heb ik aangemaakt (belichting, stoelen, tafels, sofa's, decor en songtekst), nog zonder inhoud. De grid met meubels komt nog op de categorieen en daar ga ik de practica nog voor volgen.
+
+**Feedback verwerkt**
+- De titel staat groter en met een gouden randje voor diepte via meerdere text-shadow's. In dark mode is het randje bruin.
+- De knoppen hebben nu een hoverstate en consistente hoofdletters.
+- Gradients uit de practica: een `linear-gradient` en een `radial-gradient` op de bruine achtergrond, en een vignet (ook een `radial-gradient`) over de foto. Ik heb ze geschreven in `oklch`, zoals in de oefening, met meerdere gradients per element en `background-size`, `-position` en `-repeat`.
+- Het vignet maakt de site bewust uncanny, in plaats van nieuwe afbeeldingen te laten genereren.
+- Als je door de site tabt, zag je niet welke knop geselecteerd was door de gouden rand. De geselecteerde knop wordt nu groter en goud gevuld, met een donkere band en een lichte ring.
+
+**Screenreader-test (Verteller in Chrome)**
+Verteller las eerst per teken, tot ik de weergave op items zette en scan mode gebruikte. Daarna hoorde ik: een kop niveau 1 ("Anders Gemeubileerd"), de afbeelding met mijn beschrijving, een navigatie-landmark "Categorieën", een lijst met zes items en daarna de zes links met een duidelijke naam. Alles klopte. Dingen die nog niet goed zijn: de volgorde van de knoppen in de HTML is niet gelijk aan hun volgorde op de foto, dus als je tabt, springt de focus heen en weer. _(invullen wat je nog meer opviel)_
+
+**Toetsenbord-test**
+_(invullen: bereik je alle knoppen, is de volgorde logisch, zie je de focus, werkt de skip-link, wat vond je lastig)_
+
+**WCAG-checklist**
+_(invullen na de duo-test)_
+
+**Toegankelijkheidsproblemen die ik heb opgelost**
+
+| Probleem | Oplossing |
+| --- | --- |
+| Alt-tekst van de foto zei alleen "beginwoonkamer" | Beschrijving van wat er te zien is |
+| Zes losse links, geen idee hoeveel er zijn | Links in een `ul` met `li`'s en een `aria-label` op de nav |
+| Geen skip-link | Link bovenaan die pas zichtbaar wordt als je tabt |
+| Focus niet te zien door de gouden rand | Knop wordt groter en goud gevuld, met ring |
+| Tekst op de knoppen te laag contrast op de lichte delen van de foto | Dekking van de bruine knop verhoogd naar 0,8 |
+| Inconsistente hoofdletters op de knoppen | Alle knoppen met een hoofdletter |
+
+**Checkout-vragen**
+1. WCAG staat voor Web Content Accessibility Guidelines. A11y is een afkorting van "accessibility": de a, 11 letters, de y.
+2. _(Wat vond je lastiger: alleen toetsenbord of screenreader, en waarom? Waar moet je nog mee oefenen?)_
+3. _(Met welke beperking rekening houden vind je het lastigst? Beperkt het je ontwerp?)_
+
+**AI-gebruik**
+Ik heb Claude gebruikt als gids voor uitlegs en soms om mijn bestanden na te lopen op fouten. De code heb ik zelf aangepast en getest.
 ### Ma 7 dec
 **Bi weekly geek 2**
 <img width="1600" height="1052" alt="image" src="https://github.com/user-attachments/assets/4419f753-16b5-416c-a952-3eae3534ec77" />
