@@ -37,6 +37,16 @@ img {
 body {
   font-family: "Comic Relief", system-ui;
   background-color: var(--achtergrond);
+  background-image:
+    radial-gradient(in oklch, var(--gloed), transparent 60%),
+    linear-gradient(in oklch, var(--achtergrond), var(--achtergrond-diep));
+  background-size:
+    100% 60%,
+    100% 100%;
+  background-position:
+    top center,
+    center center;
+  background-repeat: no-repeat;
   color: var(--tekst);
 }
 
