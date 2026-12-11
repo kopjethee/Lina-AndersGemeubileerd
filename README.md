@@ -17,6 +17,8 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 **Bi weekly geek 2**
 <img width="1600" height="1052" alt="image" src="https://github.com/user-attachments/assets/4419f753-16b5-416c-a952-3eae3534ec77" />
 <img width="1600" height="1040" alt="image" src="https://github.com/user-attachments/assets/edb113da-675f-496d-9bb8-55b2387ac8b3" />
+**Feedback**
+Vasilis heeft me verteld dat ik de buttons anders moet vormgeven, want als je door de website tabt krijg je niet duidelijk te zien welke button geselecteerd is door de bestaande rand om alle knoppen heen.
 
 ### Vr 4 dec 
 **Feedback**
