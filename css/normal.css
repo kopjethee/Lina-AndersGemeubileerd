@@ -175,6 +175,22 @@ figure h1 {
     0 0.06em 0 var(--titel-rand),
     0 0.12em 0.25em rgb(0 0 0 / 0.35);
 }
+body > a:first-child {
+  position: fixed;
+  top: -5rem;
+  left: 1rem;
+  z-index: 10;
+  padding: 0.75em 1.25em;
+  background-color: var(--donkerbruin);
+  color: var(--knoptekst);
+  border: 2px solid var(--goud);
+  border-radius: 2em;
+  text-decoration: none;
+}
+
+body > a:first-child:focus {
+  top: 1rem;
+}
 /**************************
 * MARK: Section ...
 **************************/
