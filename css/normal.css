@@ -144,6 +144,10 @@ figure nav a {
   text-decoration: none;
   display: grid;
   place-items: center;
+  transition:
+    background-color 0.3s,
+    color 0.3s,
+    transform 0.3s;
   z-index: 1;
 }
 figure nav a:focus-visible {
