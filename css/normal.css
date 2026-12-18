@@ -64,6 +64,7 @@ body {
 
 header {
   max-width: inherit;
+  padding: 1rem;
 }
 header a {
   display: block;
