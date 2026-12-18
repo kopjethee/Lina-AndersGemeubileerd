@@ -116,6 +116,60 @@ main > h1 {
   text-align: center;
   margin: 1rem 0;
 }
+body > form {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 5;
+  margin: 0;
+}
+
+form fieldset {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.25rem;
+  border: 2px solid var(--goud);
+  border-radius: 2em;
+  background-color: rgb(64 29 9 / 0.8);
+}
+
+form legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+form label {
+  position: relative;
+  padding: 0.4em 0.8em;
+  border-radius: 2em;
+  font-size: 0.85rem;
+  color: var(--knoptekst);
+  cursor: pointer;
+}
+
+form input {
+  position: absolute;
+  opacity: 0;
+}
+
+form label:has(:checked) {
+  background-color: var(--goud);
+  color: var(--donkerbruin);
+}
+
+form label:hover {
+  outline: 2px solid var(--goud);
+}
+
+form label:has(:focus-visible) {
+  outline: 4px solid var(--focus);
+  outline-offset: 2px;
+}
 /**************************
 * MARK: Footer
 **************************/
