@@ -78,7 +78,7 @@ header a {
 }
 
 header a span {
-  display: block;
+  display: inline;
 }
 
 header a span:last-child {
