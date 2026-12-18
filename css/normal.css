@@ -2,6 +2,7 @@
   font-family: "Ms Madi";
   src: url("../fonts/MsMadi-Regular.woff2") format("woff2");
 }
+
 @font-face {
   font-family: "Comic Relief";
   src: url("../fonts/ComicRelief-Regular.woff2") format("woff2");
@@ -464,7 +465,6 @@ figure nav li:nth-of-type(6) a {
 }
 figure h1 {
   font-family: "Ms Madi", cursive;
-
   position: absolute;
   top: 5%;
   left: 50%;
