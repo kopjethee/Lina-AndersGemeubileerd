@@ -20,6 +20,7 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 **retrospect**
 <img width="2048" height="1151" alt="image" src="https://github.com/user-attachments/assets/ff1246c4-c4e1-416f-a70c-bc2c59a7e545" />
 <img width="2048" height="1376" alt="image" src="https://github.com/user-attachments/assets/79b9b3ce-b494-4c32-ad46-71c66c30a7bc" />
+<img width="1600" height="1164" alt="WhatsApp Image 2026-12-18 at 03 42 15" src="https://github.com/user-attachments/assets/02f02cbd-5ff4-44f6-9703-81ea3e60d1ac" />
 
 
 **Algemene feedback**
