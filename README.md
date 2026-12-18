@@ -18,7 +18,9 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 **Zelfevaluatie**
 <img width="1600" height="1080" alt="WhatsApp Image 2026-12-11 at 09 42 05" src="https://github.com/user-attachments/assets/db3f18e9-3593-4485-9769-89c89ea20a25" />
 **retrospect**
-(foto nog komen)
+<img width="2048" height="1151" alt="image" src="https://github.com/user-attachments/assets/ff1246c4-c4e1-416f-a70c-bc2c59a7e545" />
+<img width="2048" height="1376" alt="image" src="https://github.com/user-attachments/assets/79b9b3ce-b494-4c32-ad46-71c66c30a7bc" />
+
 
 **Algemene feedback**
 
@@ -26,6 +28,7 @@ Er is nog werk aan de winkel (vooral de practica en de implementatie daarvan en 
 Kayleigh en Charley
 
 **Feedback oriënteren & begrijpen:**
+
 Je hebt nog geen formulier geïmplementeerd, dat moet je gaan doen. Je moet nog een aantal practica doen, een toggle implementeren voor de light/dark mode. 
 
 Je hebt wel de screenreader test gedaan en aan de hand daarvan de beschrijving aangepast. Kleurentest gedaan voor contrast. En text-shadow aangepast voor slechtzienden.
@@ -33,6 +36,7 @@ Je hebt wel de screenreader test gedaan en aan de hand daarvan de beschrijving a
 Waarom heb je aria-labels toegepast? Dat raden wij af. 
 
 **Jouw website is fluide / adaptief - feedback**
+
 Zie de punten bij je ontwerpproces. Er is nog werk aan de winkel (vooral de practica en de implementatie daarvan en het formulier) maar ik heb er vertrouwen in dat dat gaat lukken.
 
 
