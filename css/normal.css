@@ -85,9 +85,7 @@ header a span:last-child {
   margin-left: 1.5em;
 }
 
-header a:hover,
-header a:focus-visible {
-  background-color: var(--goud);
+header a:hover {
   color: var(--donkerbruin);
 }
 
