@@ -217,6 +217,25 @@ figure h1 {
 figure picture {
   display: block;
 }
+figure picture:last-of-type {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:has([value="auto"]:checked) figure picture:first-of-type {
+    display: none;
+  }
+  html:has([value="auto"]:checked) figure picture:last-of-type {
+    display: block;
+  }
+}
+
+html:has([value="dark"]:checked) figure picture:first-of-type {
+  display: none;
+}
+html:has([value="dark"]:checked) figure picture:last-of-type {
+  display: block;
+}
 figure img {
   display: block;
   width: auto;

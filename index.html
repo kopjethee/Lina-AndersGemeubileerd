@@ -32,18 +32,18 @@
       <figure class="hero">
         <h1><span>Anders</span> <span>Gemeubileerd</span></h1>
         <picture>
-          <source
-            srcset="images/donkerwoonkamer.jpg"
-            media="(width > 40em) and (prefers-color-scheme: dark)"
-          />
           <source srcset="images/woonkamer3.jpg" media="(width > 40em)" />
-          <source
-            srcset="images/donkerwoonkamerstaand1.jpg"
-            media="(prefers-color-scheme: dark)"
-          />
           <img
             src="images/woonkamer-staand.jpg"
             alt="Art nouveau woonkamer met een boekenkast, sofa, stoelen, tafel, vaas en grammofoon"
+          />
+        </picture>
+        <picture>
+          <source srcset="images/donkerwoonkamer.jpg" media="(width > 40em)" />
+          <img
+            src="images/donkerwoonkamerstaand1.jpg"
+            alt="Art nouveau woonkamer in het donker met een boekenkast, sofa, stoelen, tafel, vaas en grammofoon"
+            loading="lazy"
           />
         </picture>
         <nav id="categorieen" aria-label="Categorieën">
