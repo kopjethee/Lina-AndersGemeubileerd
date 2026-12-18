@@ -58,6 +58,46 @@
           </ul>
         </nav>
       </figure>
+      <form
+        id="nieuwsbrief"
+        popover
+        action="https://api.web3forms.com/submit"
+        method="POST"
+      >
+        <input type="hidden" name="access_key" value="JOUW_ACCESS_KEY" />
+        <input
+          type="hidden"
+          name="subject"
+          value="Nieuwe nieuwsbriefinschrijving"
+        />
+
+        <fieldset>
+          <legend>Nieuwsbrief</legend>
+          <p>Wees als eerste op de hoogte van de nieuwste meubels.</p>
+          <label>
+            Naam
+            <input type="text" name="naam" required autofocus />
+          </label>
+          <label>
+            E-mail
+            <input type="email" name="mail" required />
+          </label>
+          <label>
+            <input type="checkbox" name="akkoord" required />
+            Ik vind het goed dat jullie mijn naam en e-mailadres gebruiken om
+            mij de nieuwsbrief te sturen.
+          </label>
+        </fieldset>
+
+        <button>Inschrijven</button>
+        <button
+          type="button"
+          popovertarget="nieuwsbrief"
+          popovertargetaction="hide"
+        >
+          Sluiten
+        </button>
+      </form>
     </main>
   </body>
 </html>
