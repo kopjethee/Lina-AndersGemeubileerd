@@ -64,6 +64,7 @@ Vandaag ben ik bezig geweest met mijn titel groter en pakkender maken. Ik heb he
 <img width="1297" height="467" alt="image" src="https://github.com/user-attachments/assets/418bf153-e9b5-4676-8798-826ea7f48413" />
 
 **After**
+<img width="1207" height="467" alt="image" src="https://github.com/user-attachments/assets/17d8e10d-6989-4541-a894-44291a4cf50d" />
 
 ### Vr 4 dec 
 **Feedback**
