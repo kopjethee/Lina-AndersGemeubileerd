@@ -243,21 +243,32 @@ mijn niche is unieke meubels en decorstukken geworden, omdat ik gek ben op uniek
 
 ## Bronnen en AI-gebruik
 
-
 **Afbeeldingen:** Pinterest (zoekterm "unique furniture"). Gegenereerde afbeeldingen door Gemini.
 
-**Lettertypes:** _(naam + link, bijvoorbeeld Google Fonts)_
+**Lettertypes:** [Ms Madi](https://fonts.google.com/specimen/Ms+Madi) (titel) en [Comic Relief](https://fonts.google.com/specimen/Comic+Relief) (tekst), via Google Fonts. Times New Roman voor de kopjes en knoppen.
 
-**Tools:** W3C-validator, Squoosh, Wepdev, chrome devtools, Pinterest
+**Tools:** W3C-validator, Squoosh, Wepdev, Chrome DevTools, Pinterest, Web3Forms, Narrator (Windows-screenreader)
+
+**AI:** Claude heeft me geholpen met uitleg waar ik vastliep, De code heb ik allemaal zelf in mijn bestanden gezet. En er zijn enkele afbeeldingen in de site gegenereerd met AI
 
 **Lesstof:** Lesstof _Het web is voor iedereen_, HvA (DLO).
- Lesstof "Responsive afbeeldingen" en "Naar een responsive design", _Het web is voor iedereen_, HvA (DLO)
+- Lesstof "Responsive afbeeldingen" en "Naar een responsive design", _Het web is voor iedereen_, HvA (DLO)
+- Lesstof "Toggles" en "Formulieren", HvA (DLO)
 - Michael Burrows, "Add CSS animated hotspot links to a responsive image", https://dev.to/michaelburrows/add-css-animated-hotspot-links-to-a-responsive-image-275i
 - Jim Frenette, "CSS responsive hotspots", https://dev.to/jimfrenette/css-responsive-hotspots-1j25
 - MDN, "Layout and the containing block", https://developer.mozilla.org/docs/Web/CSS/Containing_block
 
+**Overige bronnen per onderwerp:**
+- Responsive foto's: DLO - [MDN, picture](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture), [Squoosh](https://squoosh.app/)
+- Licht en donker: DLO - [MDN, color-scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/color-scheme), [MDN, light-dark()](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/light-dark), [MDN, :has()](https://developer.mozilla.org/en-US/docs/Web/CSS/:has)
+- Lettergrootte: [MDN, clamp()](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp), [Utopia](https://utopia.fyi/type/calculator/)
+- Gradients en schaduw: DLO - [MDN, linear-gradient()](https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient), [MDN, radial-gradient()](https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/radial-gradient), [MDN, text-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/text-shadow)
+- Focus en toetsenbord: [MDN, :focus-visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible), [WebAIM, Skip Navigation Links](https://webaim.org/techniques/skipnav/)
+- Toegankelijkheid: [Microsoft, Narrator-handleiding](https://support.microsoft.com/en-us/windows/complete-guide-to-narrator-e4397a0d-ef4f-b386-d8ae-c172f109bdb1), [The A11y Project, checklist](https://www.a11yproject.com/checklist/), [W3C, Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
+- Formulier: DLO - [Web3Forms](https://web3forms.com/), [Web3Forms docs](https://docs.web3forms.com/getting-started/installation), [MDN, Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API)
+- Domein: [GitHub Docs, custom domain voor GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)
 
-**AI-gebruik:** Ik heb een AI-assistent gebruikt als gids voor uitleg en controle. Mijn ontwerp, content en code heb ik zelf gemaakt.
+
 
 ---
 
