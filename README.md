@@ -13,6 +13,16 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 5. [Feedback en wat ik ermee deed](#feedback-en-wat-ik-ermee-deed)
 
 ---
+### do 17 dec - Toggle practicum Light Dark vasilis
+
+
+<img width="1866" height="965" alt="image" src="https://github.com/user-attachments/assets/20d078fb-65ab-4898-8642-29bbc80c1fd6" />
+<img width="1053" height="622" alt="image" src="https://github.com/user-attachments/assets/73ea6fa9-4a1d-4c4d-8ad3-5ca5883aa7b7" />
+
+
+Ik moest echt heel lang zoeken naar hoe ik met pictures de ligjt en dark mode kon fixen, want ik had maar 1 picture element in mijn html maar ik heb er uiteindelijk 2 neergezet.
+
+
 ### Vr 11 dec - Zelfevaluatie, Retrospect & feedback
 
 **Zelfevaluatie**
@@ -213,6 +223,11 @@ Ik wil aan de slag gaan met aparte elementen, iets wat je niet verwacht en net g
 mijn niche is unieke meubels en decorstukken geworden, omdat ik gek ben op unieke stukken.
 
 ---
+## Wo 11 november
+
+**Oefening formulier maken voor ipad opdracht Nicky**
+
+<img width="732" height="822" alt="image" src="https://github.com/user-attachments/assets/f7efb014-f40e-40c8-8e8c-ec9e661193dc" />
 
 ## Ontwerpproces
 
