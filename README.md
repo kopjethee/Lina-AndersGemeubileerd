@@ -13,6 +13,29 @@ Repository: https://github.com/kopjethee/Lina-AndersGemeubileerd
 5. [Feedback en wat ik ermee deed](#feedback-en-wat-ik-ermee-deed)
 
 ---
+### Vr 11 dec - Zelfevaluatie, Retrospect & feedback
+
+**Zelfevaluatie**
+<img width="1600" height="1080" alt="WhatsApp Image 2026-12-11 at 09 42 05" src="https://github.com/user-attachments/assets/db3f18e9-3593-4485-9769-89c89ea20a25" />
+**retrospect**
+(foto nog komen)
+
+**Algemene feedback**
+
+Er is nog werk aan de winkel (vooral de practica en de implementatie daarvan en het formulier) maar ik heb er vertrouwen in dat dat gaat lukken!
+Kayleigh en Charley
+
+**Feedback oriënteren & begrijpen:**
+Je hebt nog geen formulier geïmplementeerd, dat moet je gaan doen. Je moet nog een aantal practica doen, een toggle implementeren voor de light/dark mode. 
+
+Je hebt wel de screenreader test gedaan en aan de hand daarvan de beschrijving aangepast. Kleurentest gedaan voor contrast. En text-shadow aangepast voor slechtzienden.
+
+Waarom heb je aria-labels toegepast? Dat raden wij af. 
+
+**Jouw website is fluide / adaptief - feedback**
+Zie de punten bij je ontwerpproces. Er is nog werk aan de winkel (vooral de practica en de implementatie daarvan en het formulier) maar ik heb er vertrouwen in dat dat gaat lukken.
+
+
 ### Do 10 dec — Feedback verwerken, toegankelijkheid testen en categoriepagina's
 
 Vandaag heb ik de feedback van 4 en 7 dec verwerkt en mijn site getest op toegankelijkheid. Het begon met de homepage: de foto vult nu het hele scherm, zonder header en zonder scrollen, zodat het echt voelt alsof je in de woonkamer staat. Op de categoriepagina's wordt "Anders Gemeubileerd" een kleine knop bovenaan om terug te gaan naar de woonkamer. Die pagina's heb ik aangemaakt (belichting, stoelen, tafels, sofa's, decor en songtekst), nog zonder inhoud. De grid met meubels komt nog op de categorieen en daar ga ik de practica nog voor volgen.
@@ -25,13 +48,18 @@ Vandaag heb ik de feedback van 4 en 7 dec verwerkt en mijn site getest op toegan
 - Als je door de site tabt, zag je niet welke knop geselecteerd was door de gouden rand. De geselecteerde knop wordt nu groter en goud gevuld, met een donkere band en een lichte ring.
 
 **Screenreader-test (Verteller in Chrome)**
-Verteller las eerst per teken, tot ik de weergave op items zette en scan mode gebruikte. Daarna hoorde ik: een kop niveau 1 ("Anders Gemeubileerd"), de afbeelding met mijn beschrijving, een navigatie-landmark "Categorieën", een lijst met zes items en daarna de zes links met een duidelijke naam. Alles klopte. Dingen die nog niet goed zijn: de volgorde van de knoppen in de HTML is niet gelijk aan hun volgorde op de foto, dus als je tabt, springt de focus heen en weer. _(invullen wat je nog meer opviel)_
+Verteller las eerst per teken, tot ik de weergave op items zette en scan mode gebruikte. Daarna hoorde ik: een kop niveau 1 ("Anders Gemeubileerd"), de afbeelding met mijn beschrijving, een navigatie-landmark "Categorieën", een lijst met zes items en daarna de zes links met een duidelijke naam. Alles klopte. Dingen die nog niet goed zijn: de volgorde van de knoppen in de HTML is niet gelijk aan hun volgorde op de foto, dus als je tabt, springt de focus heen en weer.
 
 **Toetsenbord-test**
-_(invullen: bereik je alle knoppen, is de volgorde logisch, zie je de focus, werkt de skip-link, wat vond je lastig)_
+De skip-link werkt, en je kan makkelijk tabben door de site, alle belangrijke elementen worden geselecteerd en onnodige elementen worden overgeslagen.
 
 **WCAG-checklist**
-_(invullen na de duo-test)_
+<img width="1152" height="2048" alt="image" src="https://github.com/user-attachments/assets/69b12302-eca8-47b9-bb7b-076b1b007a2a" />
+<img width="1152" height="2048" alt="image" src="https://github.com/user-attachments/assets/2d2fea87-b207-4b81-98a2-30b130b463c7" />
+<img width="1152" height="2048" alt="image" src="https://github.com/user-attachments/assets/1e27720d-22fd-4fa2-a363-02715a04050c" />
+<img width="1152" height="2048" alt="image" src="https://github.com/user-attachments/assets/664f4653-23a1-4c90-8583-a112b85045db" />
+<img width="1152" height="2048" alt="image" src="https://github.com/user-attachments/assets/5f0b75ba-511b-4fb0-a574-693f37b51e36" />
+
 
 **Toegankelijkheidsproblemen die ik heb opgelost**
 
@@ -46,11 +74,10 @@ _(invullen na de duo-test)_
 
 **Checkout-vragen**
 1. WCAG staat voor Web Content Accessibility Guidelines. A11y is een afkorting van "accessibility": de a, 11 letters, de y.
-2. _(Wat vond je lastiger: alleen toetsenbord of screenreader, en waarom? Waar moet je nog mee oefenen?)_
-3. _(Met welke beperking rekening houden vind je het lastigst? Beperkt het je ontwerp?)_
+2.  Ik vond screenreader lastiger, want ik moest de elementen zo groeperen dat je niet alleen losse letters hoorde, en soms hoorde ik dingen die ik niet eens zag op de site. Dus het was wel even zoeken in het begin
+3.  Ik vind het het lastigst om rekening te houden met mensen die kleurenblind zijn, omdat mijn website om kunst gaat, en ik het lastig vind om dingen over te brengen in de taal van kunst, als het niet overeenkomt door de ogen van iemand die de beschrijving van elementen alleen kan lezen en horen, maar misschien niet helemaal kan begrijpen.
 
-**AI-gebruik**
-Ik heb Claude gebruikt als gids voor uitlegs en soms om mijn bestanden na te lopen op fouten. De code heb ik zelf aangepast en getest.
+
 ### Ma 7 dec
 **Bi weekly geek 2**
 <img width="1600" height="1052" alt="image" src="https://github.com/user-attachments/assets/4419f753-16b5-416c-a952-3eae3534ec77" />
