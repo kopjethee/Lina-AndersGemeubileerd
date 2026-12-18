@@ -43,6 +43,7 @@ img {
 }
 
 body {
+  min-height: 100dvh;
   font-family: "Comic Relief", system-ui;
   background-color: var(--achtergrond);
   background-image:
