@@ -170,6 +170,47 @@ body > form label:has(:focus-visible) {
   outline-offset: 2px;
 }
 /**************************
+* MARK: Nieuwsbrief-knop
+**************************/
+
+body > button {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 5;
+  padding: 0.5em 1em;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 0.85rem;
+  color: var(--knoptekst);
+  background-color: rgb(64 29 9 / 0.8);
+  border: 2px solid var(--goud);
+  border-radius: 2em;
+  cursor: pointer;
+}
+
+body > button:hover {
+  background-color: var(--goud);
+  color: var(--donkerbruin);
+}
+
+body > button:focus-visible {
+  outline: 4px solid var(--focus);
+  outline-offset: 4px;
+}
+
+form[popover] {
+  margin: auto;
+  padding: 1rem;
+  color: var(--tekst);
+  background-color: var(--achtergrond);
+  border: 2px solid var(--goud);
+  border-radius: 1em;
+}
+
+form[popover]::backdrop {
+  background-color: rgb(0 0 0 / 0.6);
+}
+/**************************
 * MARK: Footer
 **************************/
 
