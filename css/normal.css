@@ -233,7 +233,7 @@ footer {
 
 :is(footer, main) form legend {
   background: inherit;
-  width: 100%;
+  calc: (100% + 2em);
   margin: 0 -1em;
   padding: 0.5em 1em 0;
   font-weight: bold;
