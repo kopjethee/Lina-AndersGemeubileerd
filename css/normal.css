@@ -70,11 +70,10 @@ header {
 header a {
   display: block;
   width: fit-content;
-  padding: 0.4em 1.2em;
   font-family: "Ms Madi", cursive;
   font-size: clamp(1.5rem, 3.5vw, 2rem);
   line-height: 0.9;
-  color: var(--knoptekst);
+  color: var(--titel);
   text-decoration: none;
 }
 
