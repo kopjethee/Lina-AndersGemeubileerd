@@ -213,6 +213,8 @@ figure::after {
 
 figure nav a,
 figure h1 {
+  font-family: "Ms Madi", cursive;
+  position: absolute;
   z-index: 1;
 }
 figure picture {
@@ -340,6 +342,8 @@ figure nav li:nth-of-type(6) a {
   } /* songtekst */
 }
 figure h1 {
+  font-family: "Ms Madi", cursive;
+
   position: absolute;
   top: 5%;
   left: 50%;
