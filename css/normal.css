@@ -122,7 +122,7 @@ body > form {
   margin: 0;
 }
 
-form fieldset {
+body > form fieldset {
   display: flex;
   gap: 0.25rem;
   margin: 0;
@@ -132,7 +132,7 @@ form fieldset {
   background-color: rgb(64 29 9 / 0.8);
 }
 
-form legend {
+body > form legend {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -141,7 +141,7 @@ form legend {
   white-space: nowrap;
 }
 
-form label {
+body > form label {
   font-family: "Times New Roman", Times, serif;
   position: relative;
   padding: 0.4em 0.8em;
@@ -151,21 +151,21 @@ form label {
   cursor: pointer;
 }
 
-form input {
+body > form imput {
   position: absolute;
   opacity: 0;
 }
 
-form label:has(:checked) {
+body > body > form label:has(:checked) {
   background-color: var(--goud);
   color: var(--donkerbruin);
 }
 
-form label:hover {
+body > form label:hover {
   outline: 2px solid var(--goud);
 }
 
-form label:has(:focus-visible) {
+body > form label:has(:focus-visible) {
   outline: 4px solid var(--focus);
   outline-offset: 2px;
 }
