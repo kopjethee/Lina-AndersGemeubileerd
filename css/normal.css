@@ -21,6 +21,13 @@
   --gloed: light-dark(#e8d5bb, #6b3a1a);
   --vignet: light-dark(rgb(40 15 5 / 0.55), rgb(0 0 0 / 0.7));
   --focus: #fff8e8;
+  html:has([value="light"]:checked) {
+    color-scheme: light;
+  }
+
+  html:has([value="dark"]:checked) {
+    color-scheme: dark;
+  }
 }
 
 *,
