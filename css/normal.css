@@ -22,6 +22,7 @@
   --vignet: light-dark(rgb(40 15 5 / 0.55), rgb(0 0 0 / 0.7));
   --focus: #fff8e8;
   --focus: #fff8e8;
+  --geldig: light-dark(#2e7d32, #7bd88f);
 }
 
 html:has([value="light"]:checked) {
@@ -174,6 +175,88 @@ body > form label:has(:focus-visible) {
 
 footer {
   max-width: inherit;
+}
+
+footer form {
+  max-width: 30em;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+footer form fieldset {
+  border: none;
+  padding: 1em;
+  margin: 0 0 1em;
+  background-color: var(--achtergrond-diep);
+}
+
+footer form legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+
+footer form label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+
+footer form label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+}
+
+footer form input {
+  font: inherit;
+}
+
+footer form input:not([type="checkbox"]) {
+  padding: 0.5em;
+  color: var(--tekst);
+  background-color: var(--achtergrond);
+  border: 1px solid var(--accent);
+  border-radius: 0.25em;
+}
+
+footer form input:hover:not([type="checkbox"]) {
+  background-color: var(--gloed);
+}
+
+footer form input:focus-visible,
+footer form button:focus-visible {
+  outline: 0.2em solid var(--accent);
+  outline-offset: 0.2em;
+}
+
+footer form input:not([type="checkbox"]):valid {
+  border-color: var(--geldig);
+}
+
+footer form input:valid:focus-visible {
+  outline-color: var(--geldig);
+}
+
+footer form button {
+  font: inherit;
+  padding: 0.6em 1.4em;
+  color: var(--knoptekst);
+  background-color: var(--donkerbruin);
+  border: 2px solid var(--goud);
+  border-radius: 2em;
+  cursor: pointer;
+}
+
+footer form button:hover {
+  background-color: var(--goud);
+  color: var(--donkerbruin);
+}
+
+footer form:valid button {
+  border-color: var(--geldig);
 }
 
 /**************************
