@@ -183,7 +183,7 @@ footer {
 main {
   max-width: none;
 }
-body:has(figure.hero) {
+body:has(figure) {
   margin: 0;
   min-height: 100dvh;
   display: grid;
