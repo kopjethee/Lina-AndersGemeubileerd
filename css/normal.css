@@ -99,7 +99,6 @@ header a:focus-visible {
   outline-offset: 4px;
 }
 h1 {
-  font-family: "Ms Madi", cursive;
   font-weight: normal;
   font-size: clamp(2.5rem, 7vw, 6rem);
   line-height: 0.9;
