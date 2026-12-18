@@ -86,7 +86,7 @@ header a span:last-child {
 }
 
 header a:hover {
-  color: var(--donkerbruin);
+  color: var(--accent);
 }
 
 header a:focus-visible {
